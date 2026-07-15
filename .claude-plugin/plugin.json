@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "loreo",
+  "displayName": "Loreo",
+  "version": "1.0.0",
+  "description": "Search meeting transcripts, recall decisions, and collect action items from Loreo.",
+  "author": {
+    "name": "Loreo",
+    "email": "support@getloreo.com",
+    "url": "https://getloreo.com"
+  },
+  "homepage": "https://getloreo.com/ai-connectors",
+  "repository": "https://github.com/farrokh/loreo-plugin",
+  "license": "MIT",
+  "keywords": ["meetings", "transcripts", "memory", "action-items", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

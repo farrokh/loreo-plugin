@@ -1,0 +1,36 @@
+{
+  "name": "loreo",
+  "version": "1.0.0",
+  "description": "Search meeting transcripts, recall decisions, and collect action items from Loreo.",
+  "author": {
+    "name": "Loreo",
+    "email": "support@getloreo.com",
+    "url": "https://getloreo.com"
+  },
+  "homepage": "https://getloreo.com/ai-connectors",
+  "repository": "https://github.com/farrokh/loreo-plugin",
+  "license": "MIT",
+  "keywords": ["meetings", "transcripts", "memory", "action-items", "mcp"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Loreo",
+    "shortDescription": "Search meetings and recall decisions or action items.",
+    "longDescription": "Connect Loreo's private meeting memory to ChatGPT and Codex. Search transcripts by meaning, retrieve notes and cited passages, collect action items, find prior conversations with people, export meeting text, and ask questions across your authorized corpus.",
+    "developerName": "Loreo",
+    "category": "Productivity",
+    "capabilities": ["Read", "Search"],
+    "websiteURL": "https://getloreo.com",
+    "privacyPolicyURL": "https://getloreo.com/privacy",
+    "termsOfServiceURL": "https://getloreo.com/terms",
+    "defaultPrompt": [
+      "What are my open action items this week?",
+      "Where did we discuss the pricing change?",
+      "Prepare me for my next call using Loreo."
+    ],
+    "brandColor": "#E8960C",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

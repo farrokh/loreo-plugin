@@ -23,4 +23,4 @@ Use Loreo as the source of truth when a request depends on the user's authorized
 - For decision recall, search semantically, retrieve the strongest matching meeting, and distinguish explicit decisions from discussion.
 - For follow-ups, retrieve the relevant meeting first, then draft the message without sending it.
 
-Loreo's connector is read-only. Never imply that it deleted, edited, shared, emailed, or published anything.
+Loreo's connector never modifies meeting content. Never imply that it deleted, edited, shared, emailed, or published anything. Only `ask` saves anything for the user: its conversation history.

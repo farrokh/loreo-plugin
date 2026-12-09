@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "loreo",
+  "displayName": "Loreo",
+  "description": "Search your Loreo meeting transcripts by meaning, recall decisions, collect action items, and ask cited questions across your authorized meetings.",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "What are my open action items this week?",
+    "Where did we discuss the pricing change?",
+    "Prepare me for my next call using Loreo."
+  ],
+  "author": {
+    "name": "Loreo",
+    "url": "https://getloreo.com"
+  },
+  "homepage": "https://getloreo.com/ai-connectors",
+  "repository": "https://github.com/farrokh/loreo-plugin",
+  "license": "MIT",
+  "keywords": ["meetings", "transcripts", "memory", "action-items", "mcp"]
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "loreo": {
+      "url": "https://api.getloreo.com/mcp"
+    }
+  }
+}

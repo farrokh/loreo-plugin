@@ -1,6 +1,6 @@
 # Loreo plugin
 
-Bring your authorized [Loreo](https://getloreo.com) meeting memory into ChatGPT, Codex, Claude, and other MCP-compatible assistants.
+Bring your authorized [Loreo](https://getloreo.com) meeting memory into ChatGPT, Codex, Claude, Google Antigravity, and other MCP-compatible assistants.
 
 Loreo can search transcripts by meaning, retrieve meeting notes and action items, find prior conversations with a person, export meeting text, and answer questions with timestamped citations. The connector never modifies, deletes, shares, or publishes meeting content. Every call writes an audit record and usage counters, and `ask` also saves its conversation history in the user's Loreo account.
 
@@ -19,6 +19,12 @@ https://api.getloreo.com/mcp
 ```
 
 When prompted, sign in to Loreo and approve the AI Agent Access disclosure. No API key is required for OAuth-capable clients.
+
+In Google Antigravity, install the plugin from the Marketplace, or from this repository:
+
+```bash
+agy plugin install https://github.com/farrokh/loreo-plugin
+```
 
 ## Privacy and control
 
